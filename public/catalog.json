@@ -3081,6 +3081,19 @@
     "last_updated": "18/11/2026"
   },
   {
+    "id": "the-bourne-conspiracy-microsoft-xbox-360",
+    "title": "The Bourne Conspiracy",
+    "author": "zhtipu",
+    "version": "0.1.0 *beta*",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/zhtipu/Bourne-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5264935",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/88524e6327a0bd5ff7cc03f86846a15e.png",
+    "last_updated": "28/11/2026"
+  },
+  {
     "id": "call-of-duty-black-ops-ii-microsoft-xbox-360",
     "title": "Call of Duty: Black Ops II",
     "author": "AlvaroEPena",
@@ -3575,6 +3588,19 @@
     "last_updated": "18/11/2026"
   },
   {
+    "id": "lego-batman-2-microsoft-xbox-360",
+    "title": "LEGO Batman 2",
+    "author": "",
+    "version": "[derzhivkurse/<br>lego-batman2-nx](https://github.com/derzhivkurse/lego-batman2-nx)",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "",
+    "source_type": "other",
+    "asset_type": "zip",
+    "steamgriddb_id": "2083",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/054aa0c776ea3619ab5edbc4f7b819da.png",
+    "last_updated": null
+  },
+  {
     "id": "lost-odyssey-microsoft-xbox-360",
     "title": "Lost Odyssey",
     "author": "Ad0ky",
@@ -3627,8 +3653,8 @@
     "last_updated": "06/11/2026"
   },
   {
-    "id": "metal-gear-rising-revengeance-microsoft-xbox-360",
-    "title": "Metal Gear Rising: Revengeance",
+    "id": "metal-gear-rising-revengeance-tuacapoo-microsoft-xbox-360",
+    "title": "Metal Gear Rising: Revengeance (tuacapoo)",
     "author": "tuancapoo",
     "version": "0.2.2",
     "original_platform": "Microsoft Xbox 360",
@@ -3638,6 +3664,19 @@
     "steamgriddb_id": "2628",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/12f4db557d4f9ab0c8f23bc53f0a58a2.png",
     "last_updated": "23/10/2026"
+  },
+  {
+    "id": "metal-gear-rising-revengeance-microsoft-xbox-360",
+    "title": "Metal Gear Rising: Revengeance",
+    "author": "Spawnn-7",
+    "version": "0.4",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/Spawnn-7/Mgrr-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2628",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/12f4db557d4f9ab0c8f23bc53f0a58a2.png",
+    "last_updated": "27/11/2026"
   },
   {
     "id": "midnight-club-los-angeles-microsoft-xbox-360",
@@ -3734,14 +3773,14 @@
     "id": "need-for-speed-carbon-microsoft-xbox-360",
     "title": "Need for Speed: Carbon",
     "author": "Kaays",
-    "version": "0.7.0",
+    "version": "1.0.0",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/Kaays/nfscarbon-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "34648",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/8eb8c14637ad7f04b17390e3c4b16ec9.png",
-    "last_updated": "14/11/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "need-for-speed-carbon-microsoft-xbox-360-zofo007",
@@ -4628,6 +4667,19 @@
     "last_updated": "12/11/2026"
   },
   {
+    "id": "pokemon-pinball-nintendo-gameboy",
+    "title": "Pokemon Pinball",
+    "author": "Niecks90",
+    "version": "0.2.0",
+    "original_platform": "Nintendo Gameboy",
+    "url": "https://github.com/Niecks90/pinball-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "25634",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/64295252d80f840bf25dee79eb141ee7.png",
+    "last_updated": "24/11/2026"
+  },
+  {
     "id": "the-legend-of-zelda-the-minish-cap-nintendo-gameboy-advance",
     "title": "The Legend of Zelda: The Minish Cap",
     "author": "HayatoG",
@@ -4657,14 +4709,14 @@
     "id": "mario-kart-super-circuit-nintendo-gameboy-advance",
     "title": "Mario Kart: Super Circuit",
     "author": "Niecks90",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "original_platform": "Nintendo Gameboy Advance",
     "url": "https://github.com/Niecks90/mksc-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "35520",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/83d788e65786046542c9354d17b92450.png",
-    "last_updated": "14/11/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "medabots-rokusho-and-metabee-nintendo-gameboy-advance",
@@ -4730,6 +4782,19 @@
     "steamgriddb_id": "35290",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/98178e2c5d08c023bf55d71236cd07f2.png",
     "last_updated": "16/09/2026"
+  },
+  {
+    "id": "wario-land-4-nintendo-gameboy-advance",
+    "title": "Wario Land 4",
+    "author": "Niecks90",
+    "version": "0.1.1",
+    "original_platform": "Nintendo Gameboy Advance",
+    "url": "https://github.com/Niecks90/warioland4-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "35607",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/05d473743a62f7f3bfc3ecad84c1519c.png",
+    "last_updated": "25/11/2026"
   },
   {
     "id": "the-legend-of-zelda-links-awakening-dx-nintendo-gameboy-color",
@@ -5198,6 +5263,19 @@
     "steamgriddb_id": "38613",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/b8db81c7134ac8de138a6ae02c78cbfb.png",
     "last_updated": "16/11/2026"
+  },
+  {
+    "id": "splinter-cell-blacklist-nintendo-wii-u",
+    "title": "Splinter Cell: Blacklist",
+    "author": "itouchdennis",
+    "version": "0.5.0",
+    "original_platform": "Nintendo Wii U",
+    "url": "https://github.com/itouchdennis/scbl-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2632",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/5dffa05994b7c919d53dd8423441a5fc.png",
+    "last_updated": "30/11/2026"
   },
   {
     "id": "the-legend-of-zelda-wind-waker-hd-nintendo-wii-u",
@@ -5939,6 +6017,32 @@
     "steamgriddb_id": "1255",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/cdfea0d249d7cf72ca4109e24d49ac82.png",
     "last_updated": "29/10/2026"
+  },
+  {
+    "id": "psychonauts-pc",
+    "title": "Psychonauts",
+    "author": "i3sey",
+    "version": "0.2.0 *prerelease*",
+    "original_platform": "PC",
+    "url": "https://github.com/i3sey/PsychoSW",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "8240",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/3ef66143a4e5311332f23b364425643e.png",
+    "last_updated": "26/11/2026"
+  },
+  {
+    "id": "psychonauts-pc-ligux01",
+    "title": "Psychonauts",
+    "author": "Ligux01",
+    "version": "0.5.2",
+    "original_platform": "PC",
+    "url": "https://github.com/Ligux01/Psychonauts-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "8240",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/3ef66143a4e5311332f23b364425643e.png",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "quake-pc",
