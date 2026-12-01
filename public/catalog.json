@@ -3,14 +3,27 @@
     "id": "adventure-time-card-wars-android-32bit",
     "title": "Adventure Time: Card Wars",
     "author": "simplePsyduck",
-    "version": "1.0",
+    "version": "1.1",
     "original_platform": "Android 32bit",
     "url": "https://github.com/simplePsyduck/CardWars_nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5466829",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/6c20e43ac89cec98c8df230057f45b3d.png",
-    "last_updated": "21/11/2026"
+    "last_updated": "25/11/2026"
+  },
+  {
+    "id": "amateur-surgeon-4-android-32bit",
+    "title": "Amateur Surgeon 4",
+    "author": "simplePsyduck",
+    "version": "v1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/simplePsyduck/AmatuerSurgeon4_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5293126",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/58a8d3fc3350f46b8512f37b654e1d74.png",
+    "last_updated": "19/11/2026"
   },
   {
     "id": "amazing-spider-man-2-android-32bit",
@@ -221,6 +234,32 @@
     "last_updated": "03/10/2026"
   },
   {
+    "id": "dungeon-hunter-android-32bit",
+    "title": "Dungeon Hunter",
+    "author": "iqbalriz",
+    "version": "0.1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/iqbalriz/dungeonhunter_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "30469",
+    "grid_image_url": null,
+    "last_updated": "28/11/2026"
+  },
+  {
+    "id": "dungeon-hunter-2-android-32bit",
+    "title": "Dungeon Hunter 2",
+    "author": "iqbalriz",
+    "version": "0.1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/iqbalriz/dungeonhunter2_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "30469",
+    "grid_image_url": null,
+    "last_updated": "28/11/2026"
+  },
+  {
     "id": "disney-crossy-road-android-32bit",
     "title": "Disney Crossy Road",
     "author": "aks796",
@@ -247,6 +286,32 @@
     "last_updated": "01/10/2026"
   },
   {
+    "id": "gangstar-miami-vindication-android-32bit",
+    "title": "Gangstar: Miami Vindication",
+    "author": "iqbalriz",
+    "version": "0.1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/iqbalriz/gangstarmiami_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5316989",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/4a46edcd99da3e7bef6905daa94d4b97.png",
+    "last_updated": "27/11/2026"
+  },
+  {
+    "id": "james-camerons-avatar-android-32bit",
+    "title": "James Cameron's Avatar",
+    "author": "iqbalriz",
+    "version": "0.1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/iqbalriz/avatar_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5849",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/e85596643aa36787cb0c057698c5f334.png",
+    "last_updated": "27/11/2026"
+  },
+  {
     "id": "jet-set-radio-android-32bit",
     "title": "Jet Set Radio",
     "author": "lemasterxar5",
@@ -271,6 +336,32 @@
     "steamgriddb_id": "5264225",
     "grid_image_url": null,
     "last_updated": "01/10/2026"
+  },
+  {
+    "id": "modern-combat-sandstorm-android-32bit",
+    "title": "Modern Combat: Sandstorm",
+    "author": "iqbalriz",
+    "version": "0.1.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/iqbalriz/mcsandstorm_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5277084",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/1ddebf104b816c1f74ddf389665f71d7.png",
+    "last_updated": "28/11/2026"
+  },
+  {
+    "id": "modern-combat-2-black-pegasus-android-32bit",
+    "title": "Modern Combat 2: Black Pegasus",
+    "author": "mzy1996",
+    "version": "1.0.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/mzy1996/mc2bp_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5454904",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/2efc242ba802bcebf969fed23b5bd858.png",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "modern-combat-3-fallen-nation-android-32bit",
@@ -323,6 +414,19 @@
     "steamgriddb_id": "5440012",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/be95edb69d202388a7817b54e0194f7b.png",
     "last_updated": "11/10/2026"
+  },
+  {
+    "id": "pivvot-android-32bit",
+    "title": "Pivvot",
+    "author": "vipotaenko02",
+    "version": "0.9.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/vipotaenko02/pivvot_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "4338",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/93f04334d788c3a859389e0f7708f1eb.png",
+    "last_updated": "29/11/2026"
   },
   {
     "id": "plants-vs-zombies-touch-android-32bit",
@@ -390,6 +494,19 @@
     "last_updated": "19/10/2026"
   },
   {
+    "id": "soulcalibur-android-32bit",
+    "title": "SoulCalibur",
+    "author": "simplePsyduck",
+    "version": "beta-v1",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/simplePsyduck/SoulCalibur_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "35327",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/28095729a217f6ec638df5f04a11e9f4.png",
+    "last_updated": "19/11/2026"
+  },
+  {
     "id": "space-hulk-android-32bit",
     "title": "Space Hulk",
     "author": "liartes",
@@ -401,6 +518,19 @@
     "steamgriddb_id": "2788",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c00c6e37c78747ce9de6c29c0d4febba.png",
     "last_updated": "06/11/2026"
+  },
+  {
+    "id": "ssx-android-32bit",
+    "title": "SSX",
+    "author": "maafeu",
+    "version": "*released*",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/maafeu/SSX-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "38268",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/f71d62eb4ea81ec091eb47efa4e627d8.png",
+    "last_updated": "19/11/2026"
   },
   {
     "id": "steven-universe-attack-the-light-android-32bit",
@@ -492,6 +622,19 @@
     "steamgriddb_id": "5254844",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/b60baa7482949cc34c20fb9772e034ac.jpg",
     "last_updated": "03/11/2026"
+  },
+  {
+    "id": "afro-samurai-android-64bit",
+    "title": "Afro Samurai",
+    "author": "BWDB07",
+    "version": "0.1.2",
+    "original_platform": "Android 64bit",
+    "url": "https://github.com/BWDB07/afro-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5268349",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/2a0389e6da479e5a5f580d36d7231f26.png",
+    "last_updated": "27/11/2026"
   },
   {
     "id": "after-burner-climax-android-64bit",
@@ -1979,14 +2122,14 @@
     "id": "sonic-dream-team-android-64bit",
     "title": "Sonic Dream Team",
     "author": "aks796",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Android 64bit",
     "url": "https://github.com/aks796/projectdream_nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5435403",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/909a5e6c4a1a8817cb282e39c7573ef0.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "sonic-dream-team-android-64bit-thorhax",
@@ -2197,6 +2340,19 @@
     "last_updated": "03/11/2026"
   },
   {
+    "id": "the-simpsons-tapped-out-android-64bit",
+    "title": "The Simpsons: Tapped Out",
+    "author": "neverlless",
+    "version": "v0.1.0",
+    "original_platform": "Android 64bit",
+    "url": "https://github.com/neverlless/tsto-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5317369",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/bd0dfcc375f75ce7de1fdd4f7e8643a7.png",
+    "last_updated": "21/11/2026"
+  },
+  {
     "id": "ticket-to-earth-android-64bit",
     "title": "Ticket to Earth",
     "author": "ChanseyIsTheBest",
@@ -2382,14 +2538,14 @@
     "id": "outrunners-arcade",
     "title": "Outrunners",
     "author": "cheviman",
-    "version": "1.3.2",
+    "version": "1.4.2",
     "original_platform": "Arcade",
     "url": "https://github.com/cheviman/outrunners-port",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5246243",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ce2e5fba47bf03aa639a79cb2819ae95.png",
-    "last_updated": "15/11/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "sega-rally-arcade",
@@ -2434,27 +2590,27 @@
     "id": "teenage-mutant-ninja-turtles-arcade",
     "title": "Teenage Mutant Ninja Turtles",
     "author": "cheviman",
-    "version": "1.1.1",
+    "version": "1.1.2",
     "original_platform": "Arcade",
     "url": "https://github.com/cheviman/tmnt-port",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5256611",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ed8ed7dd7e0836bc79f7543fca7de56f.png",
-    "last_updated": "21/11/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "the-simpsons-arcade",
     "title": "The Simpsons",
     "author": "cheviman",
-    "version": "1.0.2",
+    "version": "1.0.4",
     "original_platform": "Arcade",
     "url": "https://github.com/cheviman/simpsons-port",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "1659",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/4aff075630a02bbed130800cdbb9cf47.png",
-    "last_updated": "19/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "the-simpsons-arcade-thorhax",
@@ -2481,6 +2637,19 @@
     "steamgriddb_id": "36148",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/e2bd79902aa2c126084f080211564dc8.png",
     "last_updated": "10/10/2026"
+  },
+  {
+    "id": "wangan-midnight-maximum-tune-3dx-arcade",
+    "title": "Wangan Midnight Maximum Tune 3DX+",
+    "author": "Holymagi",
+    "version": "1.0.1",
+    "original_platform": "Arcade",
+    "url": "https://github.com/Holymagi/Super3DXPlus-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5309639",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/cd3f6f88d253b1220137642fd479db52.jpg",
+    "last_updated": "20/11/2026"
   },
   {
     "id": "black-microsoft-xbox",
@@ -2681,14 +2850,14 @@
     "id": "halo-combat-evolved-microsoft-xbox",
     "title": "Halo: Combat Evolved",
     "author": "thelinkin3000",
-    "version": "Build 143",
+    "version": "Build 144",
     "original_platform": "Microsoft Xbox",
     "url": "https://github.com/thelinkin3000/halo-ce-universal",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38383",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/09a146c8d1cfdbdb54ceb60ede93cdab.png",
-    "last_updated": "15/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "halo-combat-evolved-microsoft-xbox-seamusduncmcgrath",
@@ -2782,6 +2951,19 @@
     "last_updated": "27/10/2026"
   },
   {
+    "id": "nba-street-vol-2-microsoft-xbox",
+    "title": "NBA Street: Vol 2",
+    "author": "sBananz",
+    "version": "1.1.2",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/sBananz/STREETV2-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "37246",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/d9b83a0aed8a57ddc3f361e4b0aa76b2.png",
+    "last_updated": "28/11/2026"
+  },
+  {
     "id": "need-for-speed-carbon-microsoft-xbox",
     "title": "Need for Speed: Carbon",
     "author": "antoxa2584x",
@@ -2819,6 +3001,19 @@
     "steamgriddb_id": "29882",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/8e4374a54f3a61fa403d8d70c99bca08.png",
     "last_updated": "18/10/2026"
+  },
+  {
+    "id": "poker-smash-microsoft-xbox",
+    "title": "Poker Smash",
+    "author": "ChanseyIsTheBest",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/ChanseyIsTheBest/pokersmash-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "33465",
+    "grid_image_url": null,
+    "last_updated": "26/11/2026"
   },
   {
     "id": "shadow-the-hedgehog-microsoft-xbox",
@@ -2925,6 +3120,19 @@
     "last_updated": "22/10/2026"
   },
   {
+    "id": "ssx-3-microsoft-xbox",
+    "title": "SSX 3",
+    "author": "sBananz",
+    "version": "1.2.0",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/sBananz/SSX3NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34626",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/14a7008203a7a8e4ebb7abb51a4b4637.png",
+    "last_updated": "28/11/2026"
+  },
+  {
     "id": "tom-and-jerry-war-of-the-whiskers-microsoft-xbox",
     "title": "Tom and Jerry: War of the Whiskers",
     "author": "JohnJames29",
@@ -2936,6 +3144,19 @@
     "steamgriddb_id": "5252751",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/faaefd89ee208626ec0d134a8353f5dd.png",
     "last_updated": "02/11/2026"
+  },
+  {
+    "id": "tony-hawks-underground-2-microsoft-xbox",
+    "title": "Tony Hawk's Underground 2",
+    "author": "ip-xc",
+    "version": "*pre-release*",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/ip-xc/thug2-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34243",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/d1fbbeb938c779bf061b6a112788db9f.png",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "alice-madness-returns-microsoft-xbox-360",
@@ -2967,14 +3188,14 @@
     "id": "asuras-wrath-microsoft-xbox-360",
     "title": "Asura's Wrath",
     "author": "BanhMi93P",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/BanhMi93P/asura-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "29913",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c4c02d22655d5d3c383df7f2422409f1.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "bakugan-battle-brawlers-microsoft-xbox-360",
@@ -3006,14 +3227,14 @@
     "id": "banjo-kazooie-nuts-bolts-microsoft-xbox-360",
     "title": "Banjo-Kazooie: Nuts & Bolts",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/renut-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "37213",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/17faa600670ae46a32ff83f76e83806a.png",
-    "last_updated": "23/11/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "battleblock-theater-microsoft-xbox-360",
@@ -3032,27 +3253,27 @@
     "id": "beautiful-katamari-microsoft-xbox-360",
     "title": "Beautiful Katamari",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/katamari-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5273491",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/e9618cc0c82345ee0f8e985221d44ecf.png",
-    "last_updated": "04/11/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "bejeweled-3-microsoft-xbox-360",
     "title": "Bejeweled 3",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/bejeweled3-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "24677",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/7765222865aba54a2e22deac2ef42606.png",
-    "last_updated": "25/10/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "blue-dragon-microsoft-xbox-360",
@@ -3071,14 +3292,14 @@
     "id": "blur-microsoft-xbox-360",
     "title": "Blur",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/blur-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "10019",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/30e920df8099c4feb835211451c3aa62.png",
-    "last_updated": "18/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "the-bourne-conspiracy-microsoft-xbox-360",
@@ -3091,6 +3312,19 @@
     "asset_type": "zip",
     "steamgriddb_id": "5264935",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/88524e6327a0bd5ff7cc03f86846a15e.png",
+    "last_updated": "28/11/2026"
+  },
+  {
+    "id": "call-of-duty-advanced-warfare-microsoft-xbox-360",
+    "title": "Call of Duty: Advanced Warfare",
+    "author": "yassinsolim",
+    "version": "v0.3.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/yassinsolim/aw-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "1975",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b6fd07120f5b4368d91254d67ee43bb7.png",
     "last_updated": "28/11/2026"
   },
   {
@@ -3110,14 +3344,14 @@
     "id": "call-of-duty-modern-warfare-2-microsoft-xbox-360",
     "title": "Call of Duty: Modern Warfare 2",
     "author": "kyokoxdev",
-    "version": "1.0.1",
+    "version": "1.0.3",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/kyokoxdev/mw2nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "710",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/cc96d0754de7d47e9a9a709eb2cd451f.jpg",
-    "last_updated": "21/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "castleminer-z-microsoft-xbox-360",
@@ -3227,14 +3461,14 @@
     "id": "deadpool-microsoft-xbox-360",
     "title": "Deadpool",
     "author": "BanhMi93P",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/BanhMi93P/deadpool-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "2359",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/7c78b12691f2b2a94639b7674eba07e4.png",
-    "last_updated": "23/11/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "dead-space-1-microsoft-xbox-360",
@@ -3274,6 +3508,19 @@
     "steamgriddb_id": "38046",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/2873dd9672cab83302943cf8a4a24aaf.png",
     "last_updated": "27/10/2026"
+  },
+  {
+    "id": "devil-may-cry-microsoft-xbox-360",
+    "title": "Devil May Cry",
+    "author": "BanhMi93P",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/BanhMi93P/dmc_devil-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "36324",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/a51ab59de814cb28cb3324a0d3e23d18.png",
+    "last_updated": "25/11/2026"
   },
   {
     "id": "dishonored-microsoft-xbox-360",
@@ -3331,14 +3578,14 @@
     "id": "dragon-ball-z-budokai-3-hd-microsoft-xbox-360-ramondias07",
     "title": "Dragon Ball Z: Budokai 3 HD",
     "author": "ramonDias07",
-    "version": "0.1.56",
+    "version": "0.1.62",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ramonDias07/Budokai3-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "1701",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/16ed9d22b7fdde24ca7eb7baf3637d8f.png",
-    "last_updated": "17/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "fear-microsoft-xbox-360",
@@ -3352,6 +3599,19 @@
     "steamgriddb_id": "2012",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/6eaf935a9ba18155b5f0e5f74505f4f1.png",
     "last_updated": "06/11/2026"
+  },
+  {
+    "id": "farcry-3-microsoft-xbox-360",
+    "title": "FarCry 3",
+    "author": "plv890",
+    "version": "v1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/plv890/F-Cry3-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2262",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/00c9157a614a13927382c42cc26dbfd4.png",
+    "last_updated": "22/11/2026"
   },
   {
     "id": "farcry-4-microsoft-xbox-360",
@@ -3370,27 +3630,27 @@
     "id": "feeding-frenzy-microsoft-xbox-360",
     "title": "Feeding Frenzy",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5263822",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/0f695f02897e440a5375a242d810988b.png",
-    "last_updated": "26/10/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "feeding-frenzy-2-shipwreck-showdown-microsoft-xbox-360",
     "title": "Feeding Frenzy 2: Shipwreck Showdown",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/feedingfrenzy2-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "6137",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/250e5ad7a20b4e7552e91e25ba169075.jpg",
-    "last_updated": "26/10/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "final-fantasy-xiii-microsoft-xbox-360",
@@ -3417,6 +3677,19 @@
     "steamgriddb_id": "4269",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/2fe0b49fd9d20a994acb11f1fa72ca6e.png",
     "last_updated": "19/11/2026"
+  },
+  {
+    "id": "gears-of-war-microsoft-xbox-360",
+    "title": "Gears of War",
+    "author": "StevensND",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/StevensND/Gears-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "4572",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/def3135d5a2340a672eaa0528ff2a119.png",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "gears-of-war-2-microsoft-xbox-360",
@@ -3448,14 +3721,14 @@
     "id": "guardian-heroes-microsoft-xbox-360",
     "title": "Guardian Heroes",
     "author": "rashevskyv",
-    "version": "0.79",
+    "version": "0.118.8",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/rashevskyv/guardian-heroes-recomp-public",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "37759",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/7a3a16ffad6a50aed3f78746c5120b78.jpg",
-    "last_updated": "03/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "guitar-hero-iii-legends-of-rock-microsoft-xbox-360",
@@ -3523,6 +3796,32 @@
     "last_updated": "04/11/2026"
   },
   {
+    "id": "ilomilo-microsoft-xbox-360",
+    "title": "Ilomilo",
+    "author": "ChanseyIsTheBest",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/ChanseyIsTheBest/ilomilo-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5260639",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/ae6f1e36ebbcb307c7c1c56889b789e1.png",
+    "last_updated": "25/11/2026"
+  },
+  {
+    "id": "import-tuner-challenge-microsoft-xbox-360",
+    "title": "Import Tuner Challenge",
+    "author": "EN07Z",
+    "version": "v0.5.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/EN07Z/itc-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5376437",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/4bad3409d1e4f54ee568ab1997ec4a7d.png",
+    "last_updated": "29/11/2026"
+  },
+  {
     "id": "kameo-elements-of-power-microsoft-xbox-360",
     "title": "Kameo: Elements of Power",
     "author": "ChanseyIsTheBest",
@@ -3588,19 +3887,6 @@
     "last_updated": "18/11/2026"
   },
   {
-    "id": "lego-batman-2-microsoft-xbox-360",
-    "title": "LEGO Batman 2",
-    "author": "",
-    "version": "[derzhivkurse/<br>lego-batman2-nx](https://github.com/derzhivkurse/lego-batman2-nx)",
-    "original_platform": "Microsoft Xbox 360",
-    "url": "",
-    "source_type": "other",
-    "asset_type": "zip",
-    "steamgriddb_id": "2083",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/054aa0c776ea3619ab5edbc4f7b819da.png",
-    "last_updated": null
-  },
-  {
     "id": "lost-odyssey-microsoft-xbox-360",
     "title": "Lost Odyssey",
     "author": "Ad0ky",
@@ -3612,6 +3898,19 @@
     "steamgriddb_id": "36456",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c935ae5eb3f0ae34220b8ea163a59d43.png",
     "last_updated": "12/11/2026"
+  },
+  {
+    "id": "lost-planet-3-microsoft-xbox-360",
+    "title": "Lost Planet 3",
+    "author": "ramonDias07",
+    "version": "*pre-release*",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/ramonDias07/LP3-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2419",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/8eed6e0b5b1915db7d3bc4785bf40726.png",
+    "last_updated": "30/11/2026"
   },
   {
     "id": "mass-effect-microsoft-xbox-360",
@@ -3676,20 +3975,20 @@
     "asset_type": "zip",
     "steamgriddb_id": "2628",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/12f4db557d4f9ab0c8f23bc53f0a58a2.png",
-    "last_updated": "27/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "midnight-club-los-angeles-microsoft-xbox-360",
     "title": "Midnight Club Los Angeles",
     "author": "Wivi2013",
-    "version": "0.3.0-c230",
+    "version": "0.3.0-c330",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/Wivi2013/mcla-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5253393",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/86972bfc68537795fe3503f6407bb35b.png",
-    "last_updated": "19/11/2026"
+    "last_updated": "30/11/2026"
   },
   {
     "id": "mini-ninjas-microsoft-xbox-360",
@@ -3757,19 +4056,6 @@
     "last_updated": "08/11/2026"
   },
   {
-    "id": "nier-microsoft-xbox-360",
-    "title": "NieR",
-    "author": "LoLrD",
-    "version": "*released*",
-    "original_platform": "Microsoft Xbox 360",
-    "url": "https://github.com/LoLrD/nier-nx",
-    "source_type": "github_repo",
-    "asset_type": "zip",
-    "steamgriddb_id": "38645",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/e6a383f2090d64f1f21166b063a86631.png",
-    "last_updated": "25/11/2026"
-  },
-  {
     "id": "need-for-speed-carbon-microsoft-xbox-360",
     "title": "Need for Speed: Carbon",
     "author": "Kaays",
@@ -3809,6 +4095,19 @@
     "last_updated": "27/09/2026"
   },
   {
+    "id": "nier-gestalt-microsoft-xbox-360",
+    "title": "NieR Gestalt",
+    "author": "LoLrD",
+    "version": "*released*",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/LoLrD/nier-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5479194",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/906a14e7a829f839c08452f8b1f2a05d.png",
+    "last_updated": "29/11/2026"
+  },
+  {
     "id": "nights-into-dreams-microsoft-xbox-360",
     "title": "Nights into Dreams",
     "author": "ChanseyIsTheBest",
@@ -3838,27 +4137,27 @@
     "id": "pac-man-championship-edition-dx-microsoft-xbox-360",
     "title": "PAC-MAN Championship Edition DX",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/pacman-nx/",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "2653",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3dd2a7d47ba8a3b4e127137bdd061828.png",
-    "last_updated": "02/11/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "peggle-microsoft-xbox-360",
     "title": "Peggle",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/peggle1-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "37312",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/d5f8725b2234d16866aefae30ade5597.png",
-    "last_updated": "22/10/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "peggle-2-microsoft-xbox-360",
@@ -3898,6 +4197,19 @@
     "steamgriddb_id": "5277687",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/d405ba4799c3c7ef483513a23c07aa2c.jpg",
     "last_updated": "23/11/2026"
+  },
+  {
+    "id": "rock-band-the-beatles-microsoft-xbox-360",
+    "title": "Rock Band: The Beatles",
+    "author": "SantiBros",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/SantiBros/Pepperland-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "35538",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/c1474d7b98a1150c6f0a3044f89f7982.png",
+    "last_updated": "27/11/2026"
   },
   {
     "id": "scud-race-microsoft-xbox-360",
@@ -4030,30 +4342,56 @@
     "last_updated": "30/10/2026"
   },
   {
+    "id": "sleeping-dogs-microsoft-xbox-360",
+    "title": "Sleeping Dogs",
+    "author": "BanhMi93P",
+    "version": "1.0.3",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/BanhMi93P/sleeping-dogs-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "1767",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/e23689354edeb3c7a1444b1f3ae34657.png",
+    "last_updated": "11/28/2026"
+  },
+  {
     "id": "sonic-adventure-2-microsoft-xbox-360",
     "title": "Sonic Adventure 2",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.6",
+    "version": "1.0.8",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/sa2-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "2086",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c50b40b057149f613124fe9c535b003a.png",
-    "last_updated": "04/11/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "sonic-all-stars-racing-transformed-microsoft-xbox-360",
     "title": "Sonic & All-Stars Racing Transformed",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/sasrt-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "2067",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/8ccc79e3410e55b4dfaffda2089466a7.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "23/11/2026"
+  },
+  {
+    "id": "sonic-sega-all-stars-racing-microsoft-xbox-360",
+    "title": "Sonic & SEGA All-Stars Racing",
+    "author": "ChanseyIsTheBest",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/ChanseyIsTheBest/ssasr-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "6313",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b07e8a3bc5b233da34916d294ce7a707.png",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "sonic-the-hedgehog-2006-microsoft-xbox-360",
@@ -4121,17 +4459,43 @@
     "last_updated": "18/10/2026"
   },
   {
+    "id": "teenage-mutant-ninja-turtles-turtles-in-time-re-shelled-microsoft-xbox-360",
+    "title": "Teenage Mutant Ninja Turtles: Turtles in Time Re-Shelled",
+    "author": "rashevskyv",
+    "version": "0.1.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/rashevskyv/tmnt-turtles-in-time-reshelled-recompiled/tree/switch-port",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5268481",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/d44626b18a7717c4a5fac9a340287a60.png",
+    "last_updated": "19/11/2026"
+  },
+  {
+    "id": "tekken-6-microsoft-xbox-360",
+    "title": "Tekken 6",
+    "author": "xsaja",
+    "version": "1.0.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/xsaja/tekken6-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "29851",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/5ac473a513f5ab85e56d4f4efeb85379.png",
+    "last_updated": "27/11/2026"
+  },
+  {
     "id": "timeshift-microsoft-xbox-360",
     "title": "Timeshift",
     "author": "Vasin228",
-    "version": "*pre-release*",
+    "version": "*released*",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/Vasin228/timeshift-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "553",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c2bddf053c4efc35f82eb16a22dd0de5.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "tony-hawks-project-8-microsoft-xbox-360",
@@ -4173,6 +4537,19 @@
     "last_updated": "18/11/2026"
   },
   {
+    "id": "ultimate-marvel-vs-capcom-3-microsoft-xbox-360",
+    "title": "Ultimate Marvel vs Capcom 3",
+    "author": "woerldonz-pixel",
+    "version": "1.3",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/woerldonz-pixel/UMVC3_NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "7042",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/27e4be59ea5a3ed1e22441107e7f2aeb.png",
+    "last_updated": "28/11/2026"
+  },
+  {
     "id": "ultra-street-fighter-iv-microsoft-xbox-360",
     "title": "Ultra Street Fighter IV",
     "author": "Thorhax",
@@ -4184,19 +4561,6 @@
     "steamgriddb_id": "11332",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/9a8da182a6185560f43cda94c19017eb.png",
     "last_updated": "25/10/2026"
-  },
-  {
-    "id": "the-witcher-2-assassins-of-kings-microsoft-xbox-360",
-    "title": "The Witcher 2: Assassins of Kings",
-    "author": "v1ab1",
-    "version": "*pre-release*",
-    "original_platform": "Microsoft Xbox 360",
-    "url": "https://github.com/v1ab1/witcher2nx",
-    "source_type": "github_repo",
-    "asset_type": "zip",
-    "steamgriddb_id": "38500",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/01e91c5fa75d1dac67001b11e1d34526.png",
-    "last_updated": "13/11/2026"
   },
   {
     "id": "the-witcher-2-definitive-edition-microsoft-xbox-360",
@@ -4215,40 +4579,40 @@
     "id": "x-men-origins-wolverine-uncaged-edition-microsoft-xbox-360",
     "title": "X-Men Origins: Wolverine - Uncaged Edition",
     "author": "ramonDias07",
-    "version": "0.1.16",
+    "version": "0.1.34s",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ramonDias07/XMOW-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5247686",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3826c6d3a5755d7fffc727657a525ade.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "28/11/2026"
   },
   {
     "id": "zuma-microsoft-xbox-360",
     "title": "Zuma",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/zuma-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5857",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/eaf9391c41712aa87f5178aee396e448.png",
-    "last_updated": "28/10/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "zumas-revenge-microsoft-xbox-360",
     "title": "Zuma's Revenge",
     "author": "ChanseyIsTheBest",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/ChanseyIsTheBest/zumasrevenge-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "7268",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/5bb8fe0519310d504c92e39b45fc9acc.png",
-    "last_updated": "28/10/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "castlevania-rondo-of-blood-nec-pc-engine-turbografx-16",
@@ -4275,6 +4639,32 @@
     "steamgriddb_id": "34541",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/bfa22713f10ab2395b2edc4555fb072e.png",
     "last_updated": "09/11/2026"
+  },
+  {
+    "id": "sonic-rush-nintendo-ds",
+    "title": "Sonic Rush",
+    "author": "FurryLilManChild",
+    "version": "0.5.0",
+    "original_platform": "Nintendo DS",
+    "url": "https://github.com/FurryLilManChild/SonicRush-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "38933",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/96b5871bd63a9dd5c79c927de8527c9d.jpg",
+    "last_updated": "23/11/2026"
+  },
+  {
+    "id": "kid-icarus-uprising-nintendo-3ds",
+    "title": "Kid Icarus: Uprising",
+    "author": "Angle-Brackets",
+    "version": "v0.1.2",
+    "original_platform": "Nintendo 3DS",
+    "url": "https://github.com/Angle-Brackets/UprisingNX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5248599",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/8a0c5592a55d87bf520ed3a881469aaa.png",
+    "last_updated": "25/11/2026"
   },
   {
     "id": "the-legend-of-zelda-ocarina-of-time-3d-nintendo-3ds",
@@ -4475,14 +4865,14 @@
     "id": "mystical-ninja-starring-goemon-nintendo-64",
     "title": "Mystical Ninja Starring Goemon",
     "author": "guiwege",
-    "version": "1.0.0-alpha.1",
+    "version": "1.1.1-alpha.1",
     "original_platform": "Nintendo 64",
     "url": "https://github.com/guiwege/goemon64recomp-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "33703",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/47e596b1edee7909345c64a4d1a39517.png",
-    "last_updated": "23/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "paper-mario-nintendo-64",
@@ -4524,17 +4914,30 @@
     "last_updated": "13/08/2026"
   },
   {
+    "id": "pokmon-stadium-trilogy-nintendo-64",
+    "title": "Pokémon Stadium Trilogy",
+    "author": "clearmoon247",
+    "version": "1.0.0",
+    "original_platform": "Nintendo 64",
+    "url": "https://github.com/clearmoon247/kyujo-trilogy",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "36269",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/d5d6f4f33df6216588dad86b825be352.png",
+    "last_updated": "27/11/2026"
+  },
+  {
     "id": "snowboard-kids-2-nintendo-64",
     "title": "Snowboard Kids 2",
     "author": "D35P4C1T0",
-    "version": "1.1.0",
+    "version": "1.2.0",
     "original_platform": "Nintendo 64",
     "url": "https://github.com/D35P4C1T0/snowboardkids2-recomp-switch",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "1667",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/b1a491999695f9df23123c2290041da8.jpg",
-    "last_updated": "18/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "starcraft64-nintendo-64",
@@ -4641,8 +5044,8 @@
     "last_updated": "17/10/2026"
   },
   {
-    "id": "pokemon-gen-1-nintendo-gameboy",
-    "title": "Pokemon Gen 1",
+    "id": "pokmon-gen-1-nintendo-gameboy",
+    "title": "Pokémon Gen 1",
     "author": "bryanthaboi",
     "version": "0.4.8",
     "original_platform": "Nintendo Gameboy",
@@ -4650,25 +5053,25 @@
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5356567",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/deaf47d9953d7c0216d9c3aa944fe5ba.png",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/483cc104c452a081a5ad8b21a8ea4247.png",
     "last_updated": "16/11/2026"
   },
   {
-    "id": "pokemon-gen-2-nintendo-gameboy",
-    "title": "Pokemon Gen 2",
+    "id": "pokmon-gen-2-nintendo-gameboy",
+    "title": "Pokémon Gen 2",
     "author": "UNDERdecoded",
-    "version": "0.8.58",
+    "version": "0.8.62",
     "original_platform": "Nintendo Gameboy",
     "url": "https://github.com/UNDERdecoded/Gen2Recomped",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5356567",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/5696070ba6c2871cd129206316e2574f.png",
-    "last_updated": "12/11/2026"
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/483cc104c452a081a5ad8b21a8ea4247.png",
+    "last_updated": "29/11/2026"
   },
   {
-    "id": "pokemon-pinball-nintendo-gameboy",
-    "title": "Pokemon Pinball",
+    "id": "pokmon-pinball-nintendo-gameboy",
+    "title": "Pokémon Pinball",
     "author": "Niecks90",
     "version": "0.2.0",
     "original_platform": "Nintendo Gameboy",
@@ -4696,14 +5099,14 @@
     "id": "the-legend-of-zelda-the-minish-cap-nintendo-gameboy-advance-alexgg1014",
     "title": "The Legend of Zelda: The Minish Cap",
     "author": "Alexgg1014",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "original_platform": "Nintendo Gameboy Advance",
     "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-The-Minish-Cap-Alek-s-Ultimate-NX-Edition",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "34539",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/a687f78b9842c87225e74921765feb1b.png",
-    "last_updated": "17/10/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "mario-kart-super-circuit-nintendo-gameboy-advance",
@@ -4745,16 +5148,29 @@
     "last_updated": "19/11/2026"
   },
   {
-    "id": "pokemon-fulldex-nintendo-gameboy-advance",
-    "title": "Pokemon: FullDex",
-    "author": "mamesj",
-    "version": "1.6",
+    "id": "pokmon-emerald-nintendo-gameboy-advance",
+    "title": "Pokémon Emerald",
+    "author": "eonlynx",
+    "version": "0.5.0",
     "original_platform": "Nintendo Gameboy Advance",
-    "url": "https://github.com/mamesj/pokemon-fulldex/releases/tag/all-games-v2",
-    "source_type": "github_release",
+    "url": "https://github.com/eonlynx/emerald-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34971",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/052938e7b425df3acdd9dc4be44404ef.png",
+    "last_updated": "26/11/2026"
+  },
+  {
+    "id": "pokmon-fulldex-nintendo-gameboy-advance",
+    "title": "Pokémon: FullDex",
+    "author": "mamesj",
+    "version": "1.8",
+    "original_platform": "Nintendo Gameboy Advance",
+    "url": "https://github.com/mamesj/fulldex",
+    "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "25634",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/052938e7b425df3acdd9dc4be44404ef.png",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/64295252d80f840bf25dee79eb141ee7.png",
     "last_updated": "16/11/2026"
   },
   {
@@ -4862,6 +5278,32 @@
     "last_updated": "29/10/2026"
   },
   {
+    "id": "f-zero-gx-nintendo-gamecube",
+    "title": "F-Zero GX",
+    "author": "Thaolia",
+    "version": "*released*",
+    "original_platform": "Nintendo GameCube",
+    "url": "https://github.com/Thaolia/FZeroGX-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "4581",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/c8b79b414976ddca72cb73582ac889d3.png",
+    "last_updated": "30/11/2026"
+  },
+  {
+    "id": "harvest-moon-magical-melody-nintendo-gamecube",
+    "title": "Harvest Moon: Magical Melody",
+    "author": "zxkzxx",
+    "version": "0.1.0",
+    "original_platform": "Nintendo GameCube",
+    "url": "https://github.com/zxkzxx/HMMMGC-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34714",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/fb02b509ac1f7a297d6e257795c84987.png",
+    "last_updated": "25/11/2026"
+  },
+  {
     "id": "the-legend-of-zelda-twilight-princess-nintendo-gamecube",
     "title": "The Legend of Zelda: Twilight Princess",
     "author": "HayatoG",
@@ -4891,14 +5333,14 @@
     "id": "the-legend-of-zelda-twilight-princess-nintendo-gamecube-alexgg1014",
     "title": "The Legend of Zelda: Twilight Princess",
     "author": "Alexgg1014",
-    "version": "1.1.3",
+    "version": "1.1.5",
     "original_platform": "Nintendo GameCube",
     "url": "https://github.com/Alexgg1014/The-Legend-of-Zelda-Twilight-Princess-Alek-s-Ultimate-NX-Edition",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "34645",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/36d6a670240681fbbf69cbba0c9065ce.png",
-    "last_updated": "09/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "the-legend-of-zelda-wind-waker-nintendo-gamecube",
@@ -4930,14 +5372,14 @@
     "id": "mario-kart-double-dash-nintendo-gamecube",
     "title": "Mario Kart: Double Dash!",
     "author": "digdat0",
-    "version": "2.0.3",
+    "version": "2.0.4",
     "original_platform": "Nintendo GameCube",
     "url": "https://github.com/digdat0/mkdd-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "36068",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c22ad3828656e72b71489a0e3b20df58.png",
-    "last_updated": "21/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "mario-party-4-nintendo-gamecube",
@@ -4963,7 +5405,7 @@
     "asset_type": "zip",
     "steamgriddb_id": "38461",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/9775023850a0747ef429fcb0a7d49d65.jpg",
-    "last_updated": "22/11/2026"
+    "last_updated": "30/11/2026"
   },
   {
     "id": "metroid-prime-2-echoes-nintendo-gamecube",
@@ -4979,17 +5421,56 @@
     "last_updated": "21/11/2026"
   },
   {
+    "id": "phantasy-star-online-episode-i-ii-plus-nintendo-gamecube",
+    "title": "Phantasy Star Online Episode I & II Plus",
+    "author": "FurryLilManChild",
+    "version": "1.1.1",
+    "original_platform": "Nintendo GameCube",
+    "url": "https://github.com/FurryLilManChild/PSOPlus-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "35726",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/ba8ece82c61f9f168a8cfa6a8073641d.png",
+    "last_updated": "27/11/2026"
+  },
+  {
     "id": "sonic-riders-nintendo-gamecube",
     "title": "Sonic Riders",
     "author": "teclilla18",
-    "version": "0.9.0",
+    "version": "0.10.2",
     "original_platform": "Nintendo GameCube",
     "url": "https://github.com/teclilla18/sonic-riders-recomp",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "12904",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/1bd4f0f15ab6e834e41a13955a1ec451.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "26/11/2026"
+  },
+  {
+    "id": "the-lord-of-the-rings-the-return-of-the-king-nintendo-gamecube",
+    "title": "The Lord of the Rings: The Return of the King",
+    "author": "NiceneNerd",
+    "version": "0.1.0",
+    "original_platform": "Nintendo GameCube",
+    "url": "https://github.com/NiceneNerd/Reditus-Regis-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34940",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/5601077f1cc5aa2ec7bdad06aa84b45f.png",
+    "last_updated": "29/11/2026"
+  },
+  {
+    "id": "the-lord-of-the-rings-the-two-towers-nintendo-gamecube",
+    "title": "The Lord of the Rings: The Two Towers",
+    "author": "NiceneNerd",
+    "version": "0.1.0",
+    "original_platform": "Nintendo GameCube",
+    "url": "https://github.com/NiceneNerd/Turres-Duae-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "36485",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/043d12ba178a464118c44248d381dbbb.png",
+    "last_updated": "29/11/2026"
   },
   {
     "id": "the-spongebob-squarepants-movie-nintendo-gamecube",
@@ -5002,20 +5483,20 @@
     "asset_type": "zip",
     "steamgriddb_id": "36796",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/f6c8d8e27118385ddb8dc65273dc1d37.png",
-    "last_updated": "23/11/2026"
+    "last_updated": "24/11/2026"
   },
   {
     "id": "starfox-adventures-nintendo-gamecube",
     "title": "Starfox Adventures",
     "author": "digdat0",
-    "version": "1.0.0",
+    "version": "1.0.6",
     "original_platform": "Nintendo GameCube",
     "url": "https://github.com/digdat0/sfa-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38820",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/e9176bfe821b41775162a9beb913909c.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "super-mario-strikers-nintendo-gamecube",
@@ -5086,27 +5567,27 @@
     "id": "donkey-kong-country-2-super-nintendo-entertainment-system",
     "title": "Donkey Kong Country 2",
     "author": "souldbminerr",
-    "version": "0.0.5-NX",
+    "version": "0.0.5.1-NX",
     "original_platform": "Super Nintendo Entertainment System",
     "url": "https://github.com/souldbminerr/DKC2Recomp-NX",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "36688",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/5815383dbef0d664c7420eecc4303ae9.png",
-    "last_updated": "09/09/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "donkey-kong-country-3-super-nintendo-entertainment-system",
     "title": "Donkey Kong Country 3",
     "author": "souldbminerr",
-    "version": "0.0.5-NX1",
+    "version": "0.0.5.1-NX1",
     "original_platform": "Super Nintendo Entertainment System",
     "url": "https://github.com/souldbminerr/DKC3Recomp-NX",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "22131",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3acf3ca403eefd71d9820f4a3910284f.png",
-    "last_updated": "30/09/2026"
+    "last_updated": "28/11/2026"
   },
   {
     "id": "donkey-kong-country-3-super-nintendo-entertainment-system-1weell",
@@ -5138,14 +5619,14 @@
     "id": "illusion-of-gaia-super-nintendo-entertainment-system",
     "title": "Illusion of Gaia",
     "author": "mrOt4",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Super Nintendo Entertainment System",
     "url": "https://github.com/mrOt4/babel-recomp",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "36661",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/22abffc0501401bb45afe3b886d5df0f.png",
-    "last_updated": "16/10/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "the-legend-of-zelda-a-link-to-the-past-super-nintendo-entertainment-system",
@@ -5242,33 +5723,33 @@
     "id": "new-super-mario-bros-wii-nintendo-wii-timschneeb",
     "title": "New Super Mario Bros. Wii",
     "author": "timschneeb",
-    "version": "1.0.0",
+    "version": "1.3.0",
     "original_platform": "Nintendo Wii",
     "url": "https://github.com/timschneeb/nsmbw-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "37961",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/daa4c479f8ca6bccf503a440032e72c2.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "super-paper-mario-nintendo-wii",
     "title": "Super Paper Mario",
     "author": "Eladerino",
-    "version": "0.5.0",
+    "version": "0.5.2",
     "original_platform": "Nintendo Wii",
     "url": "https://github.com/Eladerino/spm-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38613",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/b8db81c7134ac8de138a6ae02c78cbfb.png",
-    "last_updated": "16/11/2026"
+    "last_updated": "27/11/2026"
   },
   {
     "id": "splinter-cell-blacklist-nintendo-wii-u",
     "title": "Splinter Cell: Blacklist",
     "author": "itouchdennis",
-    "version": "0.5.0",
+    "version": "0.6.0",
     "original_platform": "Nintendo Wii U",
     "url": "https://github.com/itouchdennis/scbl-nx",
     "source_type": "github_repo",
@@ -5385,14 +5866,14 @@
     "id": "call-of-duty-black-ops-ii-pc",
     "title": "Call of Duty - Black Ops II",
     "author": "HDErick",
-    "version": "0.4.1",
+    "version": "0.4.2",
     "original_platform": "PC",
     "url": "https://github.com/HDErick/BO2-Requiem-NX",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "1782",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/853695e4fd475d6b482d94895c6b595d.jpg",
-    "last_updated": "22/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "call-of-duty-united-offensive-pc",
@@ -5629,19 +6110,6 @@
     "last_updated": "21/05/2026"
   },
   {
-    "id": "fallout-new-vegas-pc",
-    "title": "Fallout: New Vegas",
-    "author": "DerilDX",
-    "version": "*unreleased*",
-    "original_platform": "PC",
-    "url": "https://github.com/DerilDX/nv-rs-nx",
-    "source_type": "github_repo",
-    "asset_type": "zip",
-    "steamgriddb_id": "2352",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/0088f68f9e771f24b774dce80886fc25.png",
-    "last_updated": "28/10/2026"
-  },
-  {
     "id": "freespace-2-pc",
     "title": "Freespace 2",
     "author": "NaGaa95",
@@ -5658,14 +6126,14 @@
     "id": "half-life-pc",
     "title": "Half Life",
     "author": "FWGS",
-    "version": "4253",
+    "version": "4261",
     "original_platform": "PC",
     "url": "https://github.com/FWGS/xash3d-fwgs/",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "21207",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/10f16ffcd88e1cf00e43178442437763.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "30/11/2026"
   },
   {
     "id": "harry-potter-and-the-chamber-of-secrets-pc",
@@ -5705,6 +6173,19 @@
     "steamgriddb_id": "4446",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/50944271f670c03e921a91a8bb616d29.jpg",
     "last_updated": "06/07/2026"
+  },
+  {
+    "id": "heroes-of-might-and-magic-iv-pc",
+    "title": "Heroes of Might and Magic IV",
+    "author": "evilHazzarD",
+    "version": "0.5.3",
+    "original_platform": "PC",
+    "url": "https://github.com/evilHazzarD/ReHoMM4",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5247455",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/95b4738e0867cc64385b42e3cb13d3b6.jpg",
+    "last_updated": "28/11/2026"
   },
   {
     "id": "insaniquarium-pc",
@@ -5892,27 +6373,27 @@
     "id": "minecraft-rust-pc",
     "title": "Minecraft Rust",
     "author": "JohnUzoka",
-    "version": "0.1.0",
+    "version": "0.3.1",
     "original_platform": "PC",
     "url": "https://github.com/JohnUzoka/horizon-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38365",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/a73027901f88055aaa0fd1a9e25d36c7.png",
-    "last_updated": "04/11/2026"
+    "last_updated": "30/11/2026"
   },
   {
     "id": "minecraft-rust-pc-kohaku743",
     "title": "Minecraft Rust",
     "author": "KoHaku743",
-    "version": "2.0.2",
+    "version": "2.2.2",
     "original_platform": "PC",
     "url": "https://github.com/KoHaku743/horizon-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38365",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/a73027901f88055aaa0fd1a9e25d36c7.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "nazi-zombies-portable-pc",
@@ -5925,7 +6406,7 @@
     "asset_type": "zip",
     "steamgriddb_id": "5439843",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/67276a7a1931f63c1609eec7c2d8f9b5.png",
-    "last_updated": "19/11/2026"
+    "last_updated": "30/11/2026"
   },
   {
     "id": "need-for-speed-ii-se-need-for-speed-iii-hot-pursuit-pc",
@@ -5983,14 +6464,14 @@
     "id": "plants-vs-zombies-dlc-edition-pc",
     "title": "Plants Vs. Zombies: DLC Edition",
     "author": "aks796",
-    "version": "*beta*-2.5.2",
+    "version": "*beta*-2.5.3",
     "original_platform": "PC",
     "url": "https://github.com/aks796/pvzdlc_nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5483971",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/57b9f94fe142f704b032132fd470711a.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "pokemmo-pc",
@@ -6383,6 +6864,32 @@
     "last_updated": "13/10/2026"
   },
   {
+    "id": "touhou-17-wily-beast-and-weakest-creature-pc",
+    "title": "Touhou 17: Wily Beast and Weakest Creature",
+    "author": "saekaze",
+    "version": "v1.00b-r1",
+    "original_platform": "PC",
+    "url": "https://github.com/saekaze/th17-switch",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "4923445",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b8f09a368d1e263f02356dfcf81a5d58.jpg",
+    "last_updated": "24/11/2026"
+  },
+  {
+    "id": "touhou-20-fossilized-wonders-pc",
+    "title": "Touhou 20: Fossilized Wonders",
+    "author": "saekaze",
+    "version": "v1.00a-r1",
+    "original_platform": "PC",
+    "url": "https://github.com/saekaze/th20-switch",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5488402",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/475ad16238d170673f846dc1d80132c8.jpg",
+    "last_updated": "25/11/2026"
+  },
+  {
     "id": "touhou-wonderful-waking-world-pc",
     "title": "Touhou Wonderful Waking World",
     "author": "saekaze",
@@ -6529,14 +7036,14 @@
     "id": "sonic-adventure-sega-dreamcast",
     "title": "Sonic Adventure",
     "author": "FurryLilManChild",
-    "version": "0.5.0",
+    "version": "1.0.0",
     "original_platform": "Sega Dreamcast",
     "url": "https://github.com/FurryLilManChild/SonicAdventureRe-NX",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "34154",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ecab0875389ce64a83f13a947994500c.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "26/11/2026"
   },
   {
     "id": "crazy-taxi-sega-dreamcast",
@@ -6578,17 +7085,17 @@
     "last_updated": "16/11/2026"
   },
   {
-    "id": "virtua-racing-deluxe-32x-sega-genesis",
-    "title": "Virtua Racing Deluxe (32x)",
+    "id": "knuckles-chaotix-sega-genesis",
+    "title": "Knuckles Chaotix",
     "author": "Thorhax",
-    "version": "1.0.0",
+    "version": "1.0.3",
     "original_platform": "Sega Genesis",
-    "url": "https://github.com/Thorhax/sega-vr-disasm",
+    "url": "https://github.com/Thorhax/ChaotixRecompiled",
     "source_type": "github_repo",
     "asset_type": "zip",
-    "steamgriddb_id": "38865",
-    "grid_image_url": "https://cdn2.steamgriddb.com/grid/0022c545e14d176a6dd894c0328cb667.png",
-    "last_updated": "02/10/2026"
+    "steamgriddb_id": "37279",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/077b979962de7dcf9c6e6cf543f8c1e6.png",
+    "last_updated": "24/11/2026"
   },
   {
     "id": "mickey-donald-collection-sega-genesis",
@@ -6628,6 +7135,45 @@
     "steamgriddb_id": "38338",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ada1538d267b5b0b9d68a3222c8c8bb5.png",
     "last_updated": "17/11/2026"
+  },
+  {
+    "id": "virtua-racing-deluxe-32x-sega-genesis",
+    "title": "Virtua Racing Deluxe (32x)",
+    "author": "Thorhax",
+    "version": "1.0.0",
+    "original_platform": "Sega Genesis",
+    "url": "https://github.com/Thorhax/sega-vr-disasm",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "38865",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/0022c545e14d176a6dd894c0328cb667.png",
+    "last_updated": "02/10/2026"
+  },
+  {
+    "id": "sonic-3d-blast-sega-saturn",
+    "title": "Sonic 3D Blast",
+    "author": "simplePsyduck",
+    "version": "1.0",
+    "original_platform": "Sega Saturn",
+    "url": "https://github.com/simplePsyduck/OpenSpinDrift_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "38776",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/a41d386bf6ecd73fc3f78500d80d9497.png",
+    "last_updated": "25/11/2026"
+  },
+  {
+    "id": "castlevania-symphony-of-the-night-sony-playstation",
+    "title": "Castlevania: Symphony of the Night",
+    "author": "rashevskyv",
+    "version": "0.8.128",
+    "original_platform": "Sony Playstation",
+    "url": "https://github.com/rashevskyv/sotn-decomp/tree/v0.8.128",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "37654",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/13e50e203d8be253cc8cd7fbe1509c63.png",
+    "last_updated": "26/11/2026"
   },
   {
     "id": "digimon-world-3-sony-playstation",
@@ -6685,14 +7231,27 @@
     "id": "tekken-3-sony-playstation",
     "title": "Tekken 3",
     "author": "markaurel13",
-    "version": "1.3",
+    "version": "1.5.1",
     "original_platform": "Sony Playstation",
     "url": "https://github.com/markaurel13/tekken3-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "34876",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/a85032c0a15f3c7048a8077595f2ee66.png",
-    "last_updated": "08/11/2026"
+    "last_updated": "23/11/2026"
+  },
+  {
+    "id": "crash-tag-team-racing-sony-playstation-2",
+    "title": "Crash Tag Team Racing",
+    "author": "Eladerino",
+    "version": "0.1.0",
+    "original_platform": "Sony Playstation 2",
+    "url": "https://github.com/Eladerino/cttr-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "39046",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/8a710257d37857819b093af66111582d.png",
+    "last_updated": "29/11/2026"
   },
   {
     "id": "downhill-domination-sony-playstation-2",
@@ -6705,7 +7264,7 @@
     "asset_type": "zip",
     "steamgriddb_id": "5253254",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/67cba4c3a1a41d3c799955574abbb2da.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "downhill-domination-sony-playstation-2-alexyt2021es",
@@ -6724,40 +7283,40 @@
     "id": "dragonball-z-budokai-tenkaichi-3-sony-playstation-2",
     "title": "Dragonball Z: Budokai Tenkaichi 3",
     "author": "alexyt2021es",
-    "version": "2.0",
+    "version": "2.1",
     "original_platform": "Sony Playstation 2",
     "url": "https://gitlab.com/alexyt2021es/DBT-NX/-/blob/main/README_EN.md",
     "source_type": "other",
     "asset_type": "zip",
     "steamgriddb_id": "33972",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/2fcd824d9156e24ad1f7344c8723ab5f.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "dragonball-z-budokai-tenkaichi-4-sony-playstation-2",
     "title": "Dragonball Z: Budokai Tenkaichi 4",
     "author": "alexyt2021es",
-    "version": "1.2",
+    "version": "1.3",
     "original_platform": "Sony Playstation 2",
     "url": "https://gitlab.com/alexyt2021es/Tenkaichi4-NX/-/blob/main/README_EN.md",
     "source_type": "other",
     "asset_type": "zip",
     "steamgriddb_id": "5254091",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ecdcdae74098d7bed20f90579e39c1e4.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "29/11/2026"
   },
   {
     "id": "jak-and-daxter-trilogy-sony-playstation-2",
     "title": "Jak and Daxter Trilogy",
     "author": "fildicio",
-    "version": "1.1.3-beta",
+    "version": "1.1.4-beta",
     "original_platform": "Sony Playstation 2",
     "url": "https://github.com/fildicio/jak-project-switch",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "35892",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/dfaf693ee0b7e6c836875161bade2eaa.jpg",
-    "last_updated": "19/11/2026"
+    "last_updated": "23/11/2026"
   },
   {
     "id": "need-for-speed-hot-pursuit-2-sony-playstation-2",
@@ -6799,6 +7358,19 @@
     "last_updated": "16/11/2026"
   },
   {
+    "id": "resident-evil-outbreak-sony-playstation-2",
+    "title": "Resident Evil Outbreak",
+    "author": "alexyt2021es",
+    "version": "1.0.0",
+    "original_platform": "Sony Playstation 2",
+    "url": "https://gitlab.com/alexyt2021es/REO-NX",
+    "source_type": "other",
+    "asset_type": "zip",
+    "steamgriddb_id": "37117",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/efc1129c3689cbcb00b243dfae22ac9c.png",
+    "last_updated": "27/11/2026"
+  },
+  {
     "id": "scooby-doo-night-of-100-frights-sony-playstation-2",
     "title": "Scooby-Doo! Night of 100 Frights",
     "author": "matthewperiut",
@@ -6815,27 +7387,40 @@
     "id": "shadow-of-the-colossus-sony-playstation-2",
     "title": "Shadow of the Colossus",
     "author": "lemasterxar5",
-    "version": "*released*",
+    "version": "0.2.0",
     "original_platform": "Sony Playstation 2",
     "url": "https://github.com/lemasterxar5/celosia-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "86",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/acaca856b38c00847ecc1ca2c02ae4b4.png",
-    "last_updated": "21/11/2026"
+    "last_updated": "25/11/2026"
   },
   {
     "id": "sly-cooper-sony-playstation-2",
     "title": "Sly Cooper",
     "author": "FridiNaTor1",
-    "version": "0.2.144",
+    "version": "0.4.165",
     "original_platform": "Sony Playstation 2",
     "url": "https://github.com/FridiNaTor1/SafeHouse",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "35240",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3750f0c2ea1c6006004b1f6416761df3.png",
-    "last_updated": "22/11/2026"
+    "last_updated": "29/11/2026"
+  },
+  {
+    "id": "twisted-metal-black-sony-playstation-2",
+    "title": "Twisted Metal: Black",
+    "author": "alexyt2021es",
+    "version": "1.0.0",
+    "original_platform": "Sony Playstation 2",
+    "url": "https://gitlab.com/alexyt2021es/TMB-NX",
+    "source_type": "other",
+    "asset_type": "zip",
+    "steamgriddb_id": "35922",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/8b29fc9c8ae3b3727d214e8ff227958b.png",
+    "last_updated": "23/11/2026"
   },
   {
     "id": "pt-silent-hills-sony-playstation-4",
@@ -6877,16 +7462,29 @@
     "last_updated": "18/10/2026"
   },
   {
+    "id": "dragons-crown-pro-sony-playstation-vita",
+    "title": "Dragons Crown Pro",
+    "author": "DevCrashDay",
+    "version": "1.0.0",
+    "original_platform": "Sony Playstation Vita",
+    "url": "https://github.com/DevCrashDay/dragons-crown-pro-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5426974",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/75ee1d77d340cb0a97ddf66a3daf85af.png",
+    "last_updated": "24/11/2026"
+  },
+  {
     "id": "god-of-war-collection-sony-playstation-vita",
     "title": "God of War Collection",
     "author": "gerisson1996",
-    "version": "v1.3",
+    "version": "v1.4",
     "original_platform": "Sony Playstation Vita",
     "url": "https://github.com/gerisson1996/gow-collection-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5248520",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/5f7f8effa79f036ca41bfce7bb14281c.jpg",
-    "last_updated": "18/11/2026"
+    "last_updated": "23/11/2026"
   }
 ]
