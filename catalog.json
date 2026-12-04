@@ -2834,6 +2834,19 @@
     "last_updated": "18/10/2026"
   },
   {
+    "id": "futurama-microsoft-xbox",
+    "title": "Futurama",
+    "author": "marmota94",
+    "version": "1.1.0",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/marmota94/futurama_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "35533",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/7eff6cd2ac4fe21916d9112687e554b1.png",
+    "last_updated": "01/12/2026"
+  },
+  {
     "id": "the-godfather-microsoft-xbox",
     "title": "The Godfather",
     "author": "CYBERPUNK20",
@@ -2915,14 +2928,14 @@
     "id": "manhunt-microsoft-xbox",
     "title": "Manhunt",
     "author": "marmota94",
-    "version": "1.0.0",
+    "version": "1.2.0",
     "original_platform": "Microsoft Xbox",
     "url": "https://github.com/marmota94/manhunt1_nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "1353",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/09b15aeee2bc9c47f03de9e6180d28a5.png",
-    "last_updated": "20/11/2026"
+    "last_updated": "02/12/2026"
   },
   {
     "id": "mortal-kombat-shaolin-monks-microsoft-xbox",
@@ -3809,6 +3822,19 @@
     "last_updated": "25/11/2026"
   },
   {
+    "id": "just-cause-2-microsoft-xbox-360",
+    "title": "Just Cause 2",
+    "author": "Vasin228",
+    "version": "p030",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/Vasin228/jc2nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "26478",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/27f6f78fe227d299b12bd3031861913e.png",
+    "last_updated": "01/12/2026"
+  },
+  {
     "id": "import-tuner-challenge-microsoft-xbox-360",
     "title": "Import Tuner Challenge",
     "author": "EN07Z",
@@ -4561,6 +4587,19 @@
     "steamgriddb_id": "11332",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/9a8da182a6185560f43cda94c19017eb.png",
     "last_updated": "25/10/2026"
+  },
+  {
+    "id": "watch-dogs-microsoft-xbox-360",
+    "title": "Watch Dogs",
+    "author": "itsv1eds",
+    "version": "*pre-release*",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/itsv1eds/watchdogs-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2823",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/df827da31d664707840bc6c221f22d72.png",
+    "last_updated": "03/12/2026"
   },
   {
     "id": "the-witcher-2-definitive-edition-microsoft-xbox-360",
