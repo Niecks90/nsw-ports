@@ -3055,6 +3055,19 @@
     "last_updated": "30/11/2026"
   },
   {
+    "id": "kung-fu-chaos-microsoft-xbox",
+    "title": "Kung Fu Chaos",
+    "author": "OutlastCode",
+    "version": "0.6.3",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/OutlastCode/Kung-Fu-Chaos-SwitchPort",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5336867",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/270b83f9000f435827db98cf125feac3.jpg",
+    "last_updated": "10/12/2026"
+  },
+  {
     "id": "madagascar-microsoft-xbox",
     "title": "Madagascar",
     "author": "gerisson1996",
@@ -3196,6 +3209,19 @@
     "steamgriddb_id": "1438",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/6a8cfab2aa11fbb342063df25c16a5f1.png",
     "last_updated": "09/12/2026"
+  },
+  {
+    "id": "psi-ops-the-mindgate-conspiracy-microsoft-xbox",
+    "title": "Psi-Ops: The Mindgate Conspiracy",
+    "author": "ModSeS",
+    "version": "0.1.0",
+    "original_platform": "Microsoft Xbox",
+    "url": "https://github.com/ModSeS/Psi-Ops-Switch",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5249151",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/331e9ab5a781dae24af777205310ef39.png",
+    "last_updated": "08/12/2026"
   },
   {
     "id": "shadow-the-hedgehog-microsoft-xbox",
@@ -3848,6 +3874,19 @@
     "last_updated": "06/11/2026"
   },
   {
+    "id": "fallout-3-microsoft-xbox-360",
+    "title": "Fallout 3",
+    "author": "YottaImoto",
+    "version": "1.0.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/YottaImoto/F3NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "2322",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/838b5a042f1761ef0b5981585a0a7f38.png",
+    "last_updated": "07/12/2026"
+  },
+  {
     "id": "fallout-new-vegas-microsoft-xbox-360",
     "title": "Fallout: New Vegas",
     "author": "CypherNoodle",
@@ -4238,6 +4277,71 @@
     "last_updated": "04/12/2026"
   },
   {
+    "id": "magic-the-gathering-duels-of-the-planeswalkers-2009-microsoft-xbox-360",
+    "title": "Magic: The Gathering - Duels of the Planeswalkers 2009",
+    "author": "IgnacioLeivaP",
+    "version": "1.1.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/IgnacioLeivaP/m09-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "12572",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/4828d2c97841cdd2637ac20faf9e28d2.png",
+    "last_updated": "09/12/2026"
+  },
+  {
+    "id": "magic-the-gathering-duels-of-the-planeswalkers-2012-microsoft-xbox-360",
+    "title": "Magic: The Gathering - Duels of the Planeswalkers 2012",
+    "author": "IgnacioLeivaP",
+    "version": "1.1.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/IgnacioLeivaP/m12-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "12604",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/9b07dafe243e6b18945a3051f6f3a95b.png",
+    "last_updated": "06/12/2026"
+  },
+  {
+    "id": "magic-the-gathering-duels-of-the-planeswalkers-2013-microsoft-xbox-360",
+    "title": "Magic: The Gathering - Duels of the Planeswalkers 2013",
+    "author": "IgnacioLeivaP",
+    "version": "1.1.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/IgnacioLeivaP/m13-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "32612",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b343b35afc1c6c5952bc0a1704db8a71.png",
+    "last_updated": "06/12/2026"
+  },
+  {
+    "id": "magic-the-gathering-duels-of-the-planeswalkers-2014-microsoft-xbox-360",
+    "title": "Magic: The Gathering - Duels of the Planeswalkers 2014",
+    "author": "IgnacioLeivaP",
+    "version": "1.0.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/IgnacioLeivaP/m14-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "12572",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/4828d2c97841cdd2637ac20faf9e28d2.png",
+    "last_updated": "06/12/2026"
+  },
+  {
+    "id": "magic-the-gathering-duels-of-the-planeswalkers-2015-microsoft-xbox-360",
+    "title": "Magic: The Gathering - Duels of the Planeswalkers 2015",
+    "author": "IgnacioLeivaP",
+    "version": "1.1.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/IgnacioLeivaP/m15-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "12572",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/4828d2c97841cdd2637ac20faf9e28d2.png",
+    "last_updated": "06/12/2026"
+  },
+  {
     "id": "mass-effect-microsoft-xbox-360",
     "title": "Mass Effect",
     "author": "nebadasSwifty",
@@ -4420,6 +4524,19 @@
     "last_updated": "27/09/2026"
   },
   {
+    "id": "need-for-speed-prostreet-microsoft-xbox-360",
+    "title": "Need for Speed: ProStreet",
+    "author": "Wivi2013",
+    "version": "0.10.6 Beta",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/Wivi2013/prostreet-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "38528",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b018c185922d15892813095e6205283a.png",
+    "last_updated": "08/12/2026"
+  },
+  {
     "id": "nier-gestalt-microsoft-xbox-360",
     "title": "NieR Gestalt",
     "author": "LoLrD",
@@ -4509,6 +4626,19 @@
     "steamgriddb_id": "5270687",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3341055cdd5c828a88052361c46fd2be.png",
     "last_updated": "03/12/2026"
+  },
+  {
+    "id": "prototype-microsoft-xbox-360",
+    "title": "Prototype",
+    "author": "lemasterxar5",
+    "version": "1.2.0",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/lemasterxar5/blacklight_reswitch",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "631",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/b22f88e3aaffe96b7f562526237db167.png",
+    "last_updated": "10/12/2026"
   },
   {
     "id": "pure-microsoft-xbox-360",
@@ -5021,14 +5151,14 @@
     "id": "mario-kart-ds-nintendo-ds",
     "title": "Mario Kart DS",
     "author": "xflipperkast",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "original_platform": "Nintendo DS",
     "url": "https://github.com/xflipperkast/MKDS_RE_NX",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "25624",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/3eed6d27b0b2dd008c1be88cce8245fc.png",
-    "last_updated": "09/12/2026"
+    "last_updated": "10/12/2026"
   },
   {
     "id": "metroid-prime-hunters-nintendo-ds",
@@ -5198,6 +5328,19 @@
     "steamgriddb_id": "38893",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/652e2fd3b2fa943f2b4ff310e419d7f2.png",
     "last_updated": "14/08/2026"
+  },
+  {
+    "id": "jet-force-gemini-nintendo-64",
+    "title": "Jet Force Gemini",
+    "author": "guiwege",
+    "version": "1.0.0-alpha.1",
+    "original_platform": "Nintendo 64",
+    "url": "https://github.com/guiwege/jetforcegemini-nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "12854",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/e40084a1c911addf8a36b6058c123cdc.png",
+    "last_updated": "08/12/2026"
   },
   {
     "id": "the-legend-of-zelda-majoras-mask-nintendo-64",
@@ -5380,6 +5523,19 @@
     "steamgriddb_id": "38815",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/fab9a7dcd9d52b19cd472721c5a7e231.png",
     "last_updated": "19/11/2026"
+  },
+  {
+    "id": "super-mario-64-ghostship-deko3d-nintendo-64",
+    "title": "Super Mario 64 (Ghostship-deko3d)",
+    "author": "Parm-1",
+    "version": "3.0.0-r1",
+    "original_platform": "Nintendo 64",
+    "url": "https://github.com/Parm-1/ghostship-deko3d",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "37177",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/f293653ffa5c0e53453463a82401dbec.png",
+    "last_updated": "06/12/2026"
   },
   {
     "id": "super-mario-64-nintendo-64",
@@ -6334,14 +6490,14 @@
     "id": "beat-banger-pc",
     "title": "Beat Banger",
     "author": "Bizzerowasnotavailable",
-    "version": "7.4.0",
+    "version": "7.7.0",
     "original_platform": "PC",
     "url": "https://github.com/Bizzerowasnotavailable/beatbanger-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "5286921",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/56ff1776cc74a19fceb458b669a22238.png",
-    "last_updated": "08/12/2026"
+    "last_updated": "09/12/2026"
   },
   {
     "id": "the-binding-of-isaac-repentance-pc",
@@ -7670,10 +7826,23 @@
     "last_updated": "17/11/2026"
   },
   {
+    "id": "sonic-3-knuckles-sega-genesis",
+    "title": "Sonic 3 & Knuckles",
+    "author": "fm360",
+    "version": "26.03.28.0-switch-rel2",
+    "original_platform": "Sega Genesis",
+    "url": "https://github.com/fm360/sonic3air",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5373744",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/274bc976f40f515d28d1db0ebfd438b3.png",
+    "last_updated": "21/09/2026"
+  },
+  {
     "id": "tiny-toon-adventures-busters-hidden-treasure-sega-genesis",
     "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
     "author": "simplePsyduck",
-    "version": "v1.0",
+    "version": "1.0",
     "original_platform": "Sega Genesis",
     "url": "https://github.com/simplePsyduck/BustersHiddenTreasure-NX",
     "source_type": "github_repo",
@@ -7850,6 +8019,19 @@
     "steamgriddb_id": "5254091",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/ecdcdae74098d7bed20f90579e39c1e4.png",
     "last_updated": "29/11/2026"
+  },
+  {
+    "id": "grand-theft-auto-vice-city-stories-sony-playstation-2",
+    "title": "Grand Theft Auto: Vice City Stories",
+    "author": "unlimited6204",
+    "version": "0.1.0",
+    "original_platform": "Sony Playstation 2",
+    "url": "https://github.com/unlimited6204/vcs_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "34363",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/c8aa48a3667e7a29486f3f978b0e0279.png",
+    "last_updated": "09/12/2026"
   },
   {
     "id": "jak-and-daxter-trilogy-sony-playstation-2",
