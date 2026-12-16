@@ -65,6 +65,19 @@
     "last_updated": "06/10/2026"
   },
   {
+    "id": "angry-birds-go-android-32bit",
+    "title": "Angry Birds Go!",
+    "author": "WarriorCrystal",
+    "version": "1.0.0",
+    "original_platform": "Android 32bit",
+    "url": "https://github.com/WarriorCrystal/ABGoNX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5280837",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/ec1ca11e50277842737042b0d4003c6a.png",
+    "last_updated": "15/12/2026"
+  },
+  {
     "id": "angry-birds-rio-android-32bit",
     "title": "Angry Birds Rio",
     "author": "aks796",
@@ -484,14 +497,14 @@
     "id": "mount-blade-warband-android-32bit",
     "title": "Mount & Blade: Warband",
     "author": "Kaays",
-    "version": "1.0.0",
+    "version": "1.0.2",
     "original_platform": "Android 32bit",
     "url": "https://github.com/Kaays/warband_nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "12300",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/8520a61c78fdbbb82a4281c629c9551f.jpg",
-    "last_updated": "13/12/2026"
+    "last_updated": "15/12/2026"
   },
   {
     "id": "need-for-speed-most-wanted-android-32bit",
@@ -3989,6 +4002,19 @@
     "steamgriddb_id": "19165",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/18b28d4f3ae3ea62495d7bf47ac2e1a7.jpg",
     "last_updated": "03/12/2026"
+  },
+  {
+    "id": "el-chavo-kart-microsoft-xbox-360",
+    "title": "El Chavo Kart",
+    "author": "FelipheStival",
+    "version": "0.0.1",
+    "original_platform": "Microsoft Xbox 360",
+    "url": "https://github.com/FelipheStival/chaves-kart-nx/blob/main/README.en.md",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "5434361",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/59237c1ba2878b0e72108a3d8dec1cb0.jpg",
+    "last_updated": "14/12/2026"
   },
   {
     "id": "fear-microsoft-xbox-360",
