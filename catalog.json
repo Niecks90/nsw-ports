@@ -1872,6 +1872,19 @@
     "last_updated": "03/12/2026"
   },
   {
+    "id": "mega-man-regeared-up-android-64bit",
+    "title": "Mega Man Regeared Up",
+    "author": "slashieeee",
+    "version": "0.3.4",
+    "original_platform": "Android 64bit",
+    "url": "https://github.com/slashieeee/megamangg_nx",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "36337",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/20f16dbde9f389fb902074b9a48881a3.png",
+    "last_updated": "16/12/2026"
+  },
+  {
     "id": "mega-man-x-regenesis-android-64bit",
     "title": "Mega Man X Regenesis",
     "author": "StevensND",
