@@ -4722,14 +4722,14 @@
     "id": "need-for-speed-prostreet-microsoft-xbox-360",
     "title": "Need for Speed: ProStreet",
     "author": "Wivi2013",
-    "version": "0.11.1 Beta4",
+    "version": "1.0.0",
     "original_platform": "Microsoft Xbox 360",
     "url": "https://github.com/Wivi2013/prostreet-nx",
     "source_type": "github_repo",
     "asset_type": "zip",
     "steamgriddb_id": "38528",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/b018c185922d15892813095e6205283a.png",
-    "last_updated": "11/12/2026"
+    "last_updated": "14/12/2026"
   },
   {
     "id": "nier-gestalt-microsoft-xbox-360",
@@ -7525,6 +7525,19 @@
     "steamgriddb_id": "2275",
     "grid_image_url": "https://cdn2.steamgriddb.com/grid/c5c5a670493f472344cb062852be6505.png",
     "last_updated": "15/11/2026"
+  },
+  {
+    "id": "rimworld-pc",
+    "title": "RimWorld",
+    "author": "Lazzarov",
+    "version": "0.20.23-beta.1",
+    "original_platform": "PC",
+    "url": "https://github.com/Lazzarov/Colony-NX",
+    "source_type": "github_repo",
+    "asset_type": "zip",
+    "steamgriddb_id": "4347",
+    "grid_image_url": "https://cdn2.steamgriddb.com/grid/22fdcb3d0b9def788e11ca18c515568d.png",
+    "last_updated": "19/12/2026"
   },
   {
     "id": "rollercoaster-tycoon-2-pc",
