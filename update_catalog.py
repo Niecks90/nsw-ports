@@ -152,28 +152,35 @@ def load_existing_catalog(filepath=OUTPUT_FILE):
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
             existing_catalog = json.load(f)
-
-        cache = {}
-        for item in existing_catalog:
-            if not isinstance(item, dict):
-                continue
-            img_url = item.get("grid_image_url")
-            sgdb_id = item.get("steamgriddb_id")
-
-            if has_valid_grid_url(img_url):
-                entry = (
-                    img_url.strip(),
-                    str(sgdb_id) if sgdb_id is not None and str(sgdb_id).strip() else None,
-                )
-                if item.get("id"):
-                    cache[item["id"]] = entry
-                norm_url = normalize_url(item.get("url"))
-                if norm_url:
-                    cache[f"url::{norm_url}"] = entry
-        return cache
+    except json.JSONDecodeError as e:
+        logging.error(f"JSON invalide dans {filepath}: {e}")
+        sys.exit(1)
     except Exception as e:
         logging.error(f"Erreur chargement {filepath}: {e}")
-        return {}
+        sys.exit(1)
+
+    if not isinstance(existing_catalog, list):
+        logging.error(f"Format invalide dans {filepath}: une liste JSON est attendue.")
+        sys.exit(1)
+
+    cache = {}
+    for item in existing_catalog:
+        if not isinstance(item, dict):
+            continue
+        img_url = item.get("grid_image_url")
+        sgdb_id = item.get("steamgriddb_id")
+
+        if has_valid_grid_url(img_url):
+            entry = (
+                img_url.strip(),
+                str(sgdb_id) if sgdb_id is not None and str(sgdb_id).strip() else None,
+            )
+            if item.get("id"):
+                cache[item["id"]] = entry
+            norm_url = normalize_url(item.get("url"))
+            if norm_url:
+                cache[f"url::{norm_url}"] = entry
+    return cache
 
 def main():
     sgdb_api_key = os.environ.get("SGDB_API_KEY")
