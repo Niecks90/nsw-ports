@@ -19,6 +19,27 @@ def slugify(text):
     text = re.sub(r'[^a-zA-Z0-9\s-]', '', text).strip().lower()
     return re.sub(r'[\s-]+', '-', text)
 
+def normalize_url(url):
+    """Normalise une URL (minuscules, trim, sans '/' final ni '.git')."""
+    if not url:
+        return ""
+    norm = str(url).strip().lower()
+    while True:
+        if norm.endswith('/'):
+            norm = norm[:-1].rstrip()
+        elif norm.endswith('.git'):
+            norm = norm[:-4].rstrip()
+        else:
+            break
+    return norm
+
+def has_valid_grid_url(url):
+    """Retourne True si grid_image_url est une chaîne non vide et non 'null'."""
+    if not isinstance(url, str):
+        return False
+    stripped = url.strip()
+    return bool(stripped) and stripped.lower() != "null"
+
 def parse_link(cell_text):
     """Extrait l'auteur et l'URL en nettoyant les balises <br>."""
     cell_text = cell_text.strip()
@@ -105,16 +126,26 @@ def fetch_sgdb_cover(title, api_key):
 
 def load_overrides(filepath=OVERRIDES_FILE):
     """Charge le dictionnaire des remplacements manuels."""
-    if os.path.exists(filepath):
-        try:
-            with open(filepath, 'r', encoding='utf-8') as f:
-                return json.load(f)
-        except Exception as e:
-            logging.error(f"Erreur chargement {filepath}: {e}")
-    return {}
+    if not os.path.exists(filepath):
+        return {}
+
+    try:
+        with open(filepath, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+    except json.JSONDecodeError as e:
+        logging.error(f"JSON invalide dans {filepath}: {e}")
+        sys.exit(1)
+    except Exception as e:
+        logging.error(f"Erreur chargement {filepath}: {e}")
+        sys.exit(1)
+
+    if not isinstance(data, dict):
+        logging.error(f"Format invalide dans {filepath}: un objet JSON est attendu.")
+        sys.exit(1)
+    return data
 
 def load_existing_catalog(filepath=OUTPUT_FILE):
-    """Charge et indexe le cache existant par ID et par Titre."""
+    """Charge et indexe le cache existant par ID exact et par URL normalisée."""
     if not os.path.exists(filepath):
         return {}
 
@@ -129,16 +160,16 @@ def load_existing_catalog(filepath=OUTPUT_FILE):
             img_url = item.get("grid_image_url")
             sgdb_id = item.get("steamgriddb_id")
 
-            if img_url and str(img_url).strip() and str(img_url).lower() != "null":
-                entry = (str(img_url).strip(), str(sgdb_id) if sgdb_id else None)
+            if has_valid_grid_url(img_url):
+                entry = (
+                    img_url.strip(),
+                    str(sgdb_id) if sgdb_id is not None and str(sgdb_id).strip() else None,
+                )
                 if item.get("id"):
                     cache[item["id"]] = entry
-                if item.get("title"):
-                    cache[f"title::{slugify(item['title'])}"] = entry
-                    # Indexation également avec titre nettoyé des balises <br>
-                    cleaned_title = re.sub(r'<\s*br\s*/?>', ' ', item['title'], flags=re.IGNORECASE)
-                    cleaned_title = re.sub(r'\s+', ' ', cleaned_title).strip()
-                    cache[f"title::{slugify(cleaned_title)}"] = entry
+                norm_url = normalize_url(item.get("url"))
+                if norm_url:
+                    cache[f"url::{norm_url}"] = entry
         return cache
     except Exception as e:
         logging.error(f"Erreur chargement {filepath}: {e}")
@@ -289,28 +320,37 @@ def main():
                     author_suffix = slugify(author) if author else f"alt-{len(catalog)}"
                     slug = f"{base_slug}-{author_suffix}"
 
-                title_key = f"title::{slugify(game)}"
+                norm_url = normalize_url(url)
+                url_key = f"url::{norm_url}" if norm_url else None
                 source_type = determine_url_source(url)
                 asset_type = 'nro' if url.endswith('.nro') else 'zip'
 
                 grid_url = None
                 sgdb_id = None
 
-                # Priorité 1 : Overrides
-                if slug in overrides_data:
-                    val = overrides_data[slug]
-                    grid_url = val if isinstance(val, str) else val.get("grid_image_url")
-                    sgdb_id = None if isinstance(val, str) else val.get("steamgriddb_id")
-                elif slugify(game) in overrides_data:
-                    val = overrides_data[slugify(game)]
-                    grid_url = val if isinstance(val, str) else val.get("grid_image_url")
-                    sgdb_id = None if isinstance(val, str) else val.get("steamgriddb_id")
+                # Priorité 1 : Overrides (si grid_image_url non vide)
+                override_entry = None
+                for override_key in (slug, slugify(game)):
+                    if override_key in overrides_data:
+                        val = overrides_data[override_key]
+                        if isinstance(val, str):
+                            cand_url, cand_sgdb_id = val, None
+                        elif isinstance(val, dict):
+                            cand_url, cand_sgdb_id = val.get("grid_image_url"), val.get("steamgriddb_id")
+                        else:
+                            continue
+                        if has_valid_grid_url(cand_url):
+                            override_entry = (cand_url.strip(), cand_sgdb_id)
+                            break
 
-                # Priorité 2 : Cache existant (par ID ou par Titre)
+                if override_entry is not None:
+                    grid_url, sgdb_id = override_entry
+
+                # Priorité 2 : Cache existant (par ID exact ou URL normalisée)
                 elif slug in existing_covers:
                     grid_url, sgdb_id = existing_covers[slug]
-                elif title_key in existing_covers:
-                    grid_url, sgdb_id = existing_covers[title_key]
+                elif url_key and url_key in existing_covers:
+                    grid_url, sgdb_id = existing_covers[url_key]
 
                 # Priorité 3 : Recherche SteamGridDB (isolée des crashs)
                 elif sgdb_api_key:
